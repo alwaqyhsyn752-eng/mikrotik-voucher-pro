@@ -15,9 +15,13 @@ jobs:
     - name: Install System Dependencies
       run: |
         sudo apt update
-        sudo apt install -y git zip unzip openjdk-17-jdk autoconf libtool pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo5 cmake libffi-dev libssl-dev
+        sudo apt install -y git zip unzip openjdk-17-jdk autoconf libtool pkg-config zlib1g-dev libncursesw5-dev cmake libffi-dev libssl-dev
     - name: Install Buildozer
       run: pip install --upgrade buildozer cython
+    - name: Set version dynamically
+      run: |
+        VC=${{ github.run_number }}
+        sed -i "s/^version = .*/version = 1.0.$VC/" buildozer.spec
     - name: Build APK
       run: |
         yes | buildozer android debug

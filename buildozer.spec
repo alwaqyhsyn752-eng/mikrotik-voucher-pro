@@ -4,7 +4,7 @@ package.name = mikrotikfinder
 package.domain = com.cyberpro
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas,db,txt,json
-version = 1.0.${{ github.run_number }}
+version = 1.0.0
 requirements = python3==3.10.11,kivy==2.3.0,aiohttp==3.8.6,beautifulsoup4==4.12.2,chardet==5.2.0,multidict==6.0.4,yarl==1.9.4,async-timeout==4.0.3,colorama,plyer,jnius==1.6.1,android,openssl,libffi
 orientation = portrait
 fullscreen = 0
