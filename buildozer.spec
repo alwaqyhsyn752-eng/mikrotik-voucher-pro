@@ -1,0 +1,25 @@
+[app]
+title = MikroTik Finder Pro
+package.name = mikrotikfinder
+package.domain = com.cyberpro
+source.dir = .
+source.include_exts = py,png,jpg,kv,atlas,db,txt,json
+version = 1.0.0
+requirements = python3,kivy==2.3.0,requests,urllib3,chardet,idna,certifi,aiohttp,beautifulsoup4,colorama,plyer,pyjnius,android,openssl
+orientation = portrait
+fullscreen = 0
+android.permissions = INTERNET,ACCESS_NETWORK_STATE,ACCESS_WIFI_STATE,FOREGROUND_SERVICE,POST_NOTIFICATIONS,WAKE_LOCK
+android.api = 33
+android.minapi = 23
+android.ndk = 25b
+android.sdk = 33
+android.accept_sdk_license = True
+android.archs = arm64-v8a, armeabi-v7a
+android.allow_backup = True
+icon.filename = %(source.dir)s/icon.png
+presplash.filename = %(source.dir)s/icon.png
+android.release_artifact = apk
+android.debug_artifact = apk
+android.pause_on_start = False
+android.wakelock = True
+android.private_storage = True
